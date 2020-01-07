@@ -26,4 +26,4 @@ Ask The Oracle setup instructions:
 5. Alexa should now be connected to your Ask The Oracle Google sheet. Do a simple test.
    * Try it out by telling Alexa: "Alexa, Ask The Oracle who is the Oracle?"
    * Navigate to the Ask The Oracle Google sheet and add or change any questions you like. You can also share the sheet with others so they can add their own questions and answers.
-   
+   * Optional: Edit the options in the Google Sheet "Settings" tab to further customize responses.
