@@ -8,7 +8,7 @@ Prerequisites:
    * A desktop web browser (recommended over mobile)
 
 Ask The Oracle setup instructions:
-1. Enable the "Ask The Oracle" skill in the Alexa mobile app or on your Alexa device by saying "Alexa, start Ask The Oracle".  If Alexa asks if you would like to enable, tell her "yes". When the skill is enabled Alexa should respond with "What question would you like to ask the Oracle?". Just say "Alexa, exit" and complete the rest of the instructions below.
+1. Enable the "Ask The Oracle" skill in the Alexa mobile app or on your Alexa device by saying "Alexa, Ask The Oracle".  If Alexa asks if you would like to enable, tell her "yes". When the skill is enabled Alexa should respond with "What question would you like to ask the Oracle?". Just say "Alexa, exit" and complete the rest of the instructions below.
 2. Create your personal "Ask The Oracle" Google sheet:
    * Navigate to the "Ask The Oracle Template" Google sheet: https://docs.google.com/spreadsheets/d/1Qi0cP5YQ3BEPfDEH46kfKOp3z5Wjh-jDH12adRjjKmk
    * Click: File > Make a Copy, then type a name that you want to use for the sheet and click "OK"
